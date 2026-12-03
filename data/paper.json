@@ -2459,8 +2459,9 @@
     "edge": 0.24108130032594485,
     "shares": 62.5,
     "placed_at": "2026-11-30T06:38:11.141273Z",
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -10.0,
+    "settled_at": "2026-12-03T14:08:13.538758Z"
   },
   {
     "id": "9fdc14acf042f74c",
@@ -2472,8 +2473,9 @@
     "edge": 0.11339097217753938,
     "shares": 47.61904761904762,
     "placed_at": "2026-12-01T00:39:32.905038Z",
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -10.0,
+    "settled_at": "2026-12-03T14:08:13.538758Z"
   },
   {
     "id": "7dcc3de8ffe47c7b",
@@ -2485,8 +2487,9 @@
     "edge": 0.09506399212434341,
     "shares": 27.77777777777778,
     "placed_at": "2026-12-01T14:42:01.369707Z",
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -10.0,
+    "settled_at": "2026-12-03T14:08:13.538758Z"
   },
   {
     "id": "360e21d10f2b1baa",
@@ -2550,6 +2553,58 @@
     "edge": 0.17082791497249272,
     "shares": 37.03703703703704,
     "placed_at": "2026-12-02T20:26:39.165694Z",
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": "05b6ad3c1f519987",
+    "market": "nyc",
+    "target_date": "2026-12-04",
+    "bucket": "56-57°F",
+    "p": 0.3552185541554478,
+    "best_ask": 0.24,
+    "edge": 0.1152185541554478,
+    "shares": 41.66666666666667,
+    "placed_at": "2026-12-03T14:08:13.538758Z",
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": "06140e8412bd8b00",
+    "market": "nyc",
+    "target_date": "2026-12-05",
+    "bucket": "64-65°F",
+    "p": 0.46954479086915935,
+    "best_ask": 0.19,
+    "edge": 0.27954479086915934,
+    "shares": 52.63157894736842,
+    "placed_at": "2026-12-03T14:08:13.538758Z",
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": "ae6337d3bad784e5",
+    "market": "london",
+    "target_date": "2026-12-05",
+    "bucket": "8°C",
+    "p": 0.2100135064186781,
+    "best_ask": 0.1,
+    "edge": 0.1100135064186781,
+    "shares": 100.0,
+    "placed_at": "2026-12-03T14:08:13.538758Z",
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": "f6688193e3daeca3",
+    "market": "hong-kong",
+    "target_date": "2026-12-05",
+    "bucket": "25°C",
+    "p": 0.22069282675859245,
+    "best_ask": 0.11,
+    "edge": 0.11069282675859245,
+    "shares": 90.9090909090909,
+    "placed_at": "2026-12-03T14:08:13.538758Z",
     "status": "open",
     "pnl": null
   }
