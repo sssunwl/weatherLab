@@ -2764,5 +2764,18 @@
     "placed_at": "2026-12-09T10:01:14.214208Z",
     "status": "open",
     "pnl": null
+  },
+  {
+    "id": "4969fa9c8bb4d825",
+    "market": "nyc",
+    "target_date": "2026-12-11",
+    "bucket": "48-49°F",
+    "p": 0.4336049624096604,
+    "best_ask": 0.23,
+    "edge": 0.2036049624096604,
+    "shares": 43.47826086956522,
+    "placed_at": "2026-12-10T01:57:22.547657Z",
+    "status": "open",
+    "pnl": null
   }
 ]
