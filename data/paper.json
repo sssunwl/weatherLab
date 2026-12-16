@@ -2961,5 +2961,44 @@
     "placed_at": "2026-12-15T18:39:49.338192Z",
     "status": "open",
     "pnl": null
+  },
+  {
+    "id": "7a6227a3771f3d82",
+    "market": "nyc",
+    "target_date": "2026-12-18",
+    "bucket": "44-45°F",
+    "p": 0.4607732142211733,
+    "best_ask": 0.1,
+    "edge": 0.36077321422117326,
+    "shares": 100.0,
+    "placed_at": "2026-12-16T11:12:33.489380Z",
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": "055912bdf54b7ab1",
+    "market": "london",
+    "target_date": "2026-12-17",
+    "bucket": "10°C",
+    "p": 0.4943619408608597,
+    "best_ask": 0.41,
+    "edge": 0.08436194086085974,
+    "shares": 24.390243902439025,
+    "placed_at": "2026-12-16T11:12:33.489380Z",
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": "f86622e44b25b782",
+    "market": "london",
+    "target_date": "2026-12-18",
+    "bucket": "10°C",
+    "p": 0.33918329527103935,
+    "best_ask": 0.1,
+    "edge": 0.23918329527103935,
+    "shares": 100.0,
+    "placed_at": "2026-12-16T11:12:33.489380Z",
+    "status": "open",
+    "pnl": null
   }
 ]
