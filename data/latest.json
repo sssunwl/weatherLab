@@ -1,134 +1,19 @@
 {
-  "generated_at": "2026-12-21T20:35:22.898466Z",
+  "generated_at": "2026-12-22T05:47:44.395841Z",
   "snapshots": [
     {
-      "snapshot_at": "2026-12-21T20:35:22.898466Z",
-      "market": "london",
-      "market_name": "倫敦 LCY",
-      "target_date": "2026-12-21",
-      "tz": "Europe/London",
-      "unit": "C",
-      "bias": -0.5499999999999998,
-      "n_members": 82,
-      "mean": 9.18780487804878,
-      "p10": 8.75,
-      "p50": 9.149999999999999,
-      "p90": 9.74,
-      "buckets": [
-        {
-          "label": "3°C or below",
-          "lo": null,
-          "hi": 3,
-          "mid": 0.0005,
-          "best_bid": null,
-          "best_ask": 0.001,
-          "p": 5.415722071342227e-18
-        },
-        {
-          "label": "4°C",
-          "lo": 4,
-          "hi": 4,
-          "mid": 0.0005,
-          "best_bid": null,
-          "best_ask": 0.001,
-          "p": 1.578899612679113e-12
-        },
-        {
-          "label": "5°C",
-          "lo": 5,
-          "hi": 5,
-          "mid": 0.0005,
-          "best_bid": null,
-          "best_ask": 0.001,
-          "p": 2.9799785331764118e-08
-        },
-        {
-          "label": "6°C",
-          "lo": 6,
-          "hi": 6,
-          "mid": 0.0005,
-          "best_bid": null,
-          "best_ask": 0.001,
-          "p": 4.6416705215500163e-05
-        },
-        {
-          "label": "7°C",
-          "lo": 7,
-          "hi": 7,
-          "mid": 0.0005,
-          "best_bid": null,
-          "best_ask": 0.001,
-          "p": 0.007413802459605862
-        },
-        {
-          "label": "8°C",
-          "lo": 8,
-          "hi": 8,
-          "mid": 0.0005,
-          "best_bid": null,
-          "best_ask": 0.001,
-          "p": 0.15520474845881116
-        },
-        {
-          "label": "9°C",
-          "lo": 9,
-          "hi": 9,
-          "mid": 0.9805,
-          "best_bid": 0.969,
-          "best_ask": 0.99,
-          "p": 0.5104982376710337
-        },
-        {
-          "label": "10°C",
-          "lo": 10,
-          "hi": 10,
-          "mid": 0.0195,
-          "best_bid": 0.011,
-          "best_ask": 0.024,
-          "p": 0.2961582960139608
-        },
-        {
-          "label": "11°C",
-          "lo": 11,
-          "hi": 11,
-          "mid": 0.0005,
-          "best_bid": null,
-          "best_ask": 0.001,
-          "p": 0.03022962867209903
-        },
-        {
-          "label": "12°C",
-          "lo": 12,
-          "hi": 12,
-          "mid": 0.0005,
-          "best_bid": null,
-          "best_ask": 0.001,
-          "p": 0.0004481182366203968
-        },
-        {
-          "label": "13°C or higher",
-          "lo": 13,
-          "hi": null,
-          "mid": 0.0005,
-          "best_bid": null,
-          "best_ask": 0.001,
-          "p": 7.219812894090837e-07
-        }
-      ]
-    },
-    {
-      "snapshot_at": "2026-12-21T20:35:22.898466Z",
+      "snapshot_at": "2026-12-22T05:47:44.395841Z",
       "market": "london",
       "market_name": "倫敦 LCY",
       "target_date": "2026-12-22",
       "tz": "Europe/London",
       "unit": "C",
-      "bias": -0.5499999999999998,
+      "bias": -0.6999999999999998,
       "n_members": 82,
-      "mean": 8.206097560975609,
-      "p10": 7.85,
-      "p50": 8.149999999999999,
-      "p90": 8.649999999999999,
+      "mean": 8.410975609756097,
+      "p10": 8.1,
+      "p50": 8.4,
+      "p90": 8.799999999999999,
       "buckets": [
         {
           "label": "2°C or below",
@@ -146,7 +31,7 @@
           "mid": 0.0005,
           "best_bid": null,
           "best_ask": 0.001,
-          "p": 2.636793222789925e-13
+          "p": 9.666386932086957e-15
         },
         {
           "label": "4°C",
@@ -155,7 +40,7 @@
           "mid": 0.0005,
           "best_bid": null,
           "best_ask": 0.001,
-          "p": 8.917357948263055e-09
+          "p": 6.550879114232106e-10
         },
         {
           "label": "5°C",
@@ -164,7 +49,7 @@
           "mid": 0.0005,
           "best_bid": null,
           "best_ask": 0.001,
-          "p": 2.3417371452712593e-05
+          "p": 3.5231625315287422e-06
         },
         {
           "label": "6°C",
@@ -173,43 +58,43 @@
           "mid": 0.0005,
           "best_bid": null,
           "best_ask": 0.001,
-          "p": 0.005532515664953335
+          "p": 0.0016821571551422086
         },
         {
           "label": "7°C",
           "lo": 7,
           "hi": 7,
-          "mid": 0.005,
-          "best_bid": 0.003,
-          "best_ask": 0.008,
-          "p": 0.1440823285365109
+          "mid": 0.0005,
+          "best_bid": null,
+          "best_ask": 0.001,
+          "p": 0.08144553667709681
         },
         {
           "label": "8°C",
           "lo": 8,
           "hi": 8,
-          "mid": 0.375,
-          "best_bid": 0.36,
-          "best_ask": 0.39,
-          "p": 0.5184049211165512
+          "mid": 0.285,
+          "best_bid": 0.26,
+          "best_ask": 0.3,
+          "p": 0.47339393713433686
         },
         {
           "label": "9°C",
           "lo": 9,
           "hi": 9,
-          "mid": 0.615,
-          "best_bid": 0.6,
-          "best_ask": 0.62,
-          "p": 0.3029737897865521
+          "mid": 0.68,
+          "best_bid": 0.67,
+          "best_ask": 0.7,
+          "p": 0.3922319085778262
         },
         {
           "label": "10°C",
           "lo": 10,
           "hi": 10,
-          "mid": 0.008,
-          "best_bid": 0.006,
-          "best_ask": 0.01,
-          "p": 0.028621674675998767
+          "mid": 0.009,
+          "best_bid": 0.005,
+          "best_ask": 0.013,
+          "p": 0.050234063059127344
         },
         {
           "label": "11°C",
@@ -218,41 +103,41 @@
           "mid": 0.0015,
           "best_bid": null,
           "best_ask": 0.003,
-          "p": 0.0003608800355714236
+          "p": 0.0010061037608808969
         },
         {
           "label": "12°C or higher",
           "lo": 12,
           "hi": null,
-          "mid": 0.0005,
+          "mid": 0.002,
           "best_bid": null,
-          "best_ask": 0.001,
-          "p": 4.6389478798287263e-07
+          "best_ask": 0.004,
+          "p": 2.769817960233448e-06
         }
       ]
     },
     {
-      "snapshot_at": "2026-12-21T20:35:22.898466Z",
+      "snapshot_at": "2026-12-22T05:47:44.395841Z",
       "market": "london",
       "market_name": "倫敦 LCY",
       "target_date": "2026-12-23",
       "tz": "Europe/London",
       "unit": "C",
-      "bias": -0.5499999999999998,
+      "bias": -0.6999999999999998,
       "n_members": 82,
-      "mean": 11.769512195121951,
-      "p10": 10.45,
-      "p50": 11.85,
-      "p90": 13.149999999999999,
+      "mean": 11.895121951219512,
+      "p10": 10.709999999999999,
+      "p50": 12.1,
+      "p90": 12.889999999999999,
       "buckets": [
         {
           "label": "5°C or below",
           "lo": null,
           "hi": 5,
-          "mid": 0.0055,
+          "mid": 0.0015,
           "best_bid": null,
-          "best_ask": 0.011,
-          "p": 9.297034686821417e-14
+          "best_ask": 0.003,
+          "p": 4.048252248328315e-16
         },
         {
           "label": "6°C",
@@ -261,7 +146,7 @@
           "mid": 0.0005,
           "best_bid": null,
           "best_ask": 0.001,
-          "p": 2.437085105537913e-09
+          "p": 3.665862667623907e-11
         },
         {
           "label": "7°C",
@@ -270,25 +155,25 @@
           "mid": 0.001,
           "best_bid": null,
           "best_ask": 0.002,
-          "p": 4.680566527323152e-06
+          "p": 2.4386034493490265e-07
         },
         {
           "label": "8°C",
           "lo": 8,
           "hi": 8,
-          "mid": 0.003,
-          "best_bid": 0.001,
-          "best_ask": 0.005,
-          "p": 0.0008259774373631451
+          "mid": 0.002,
+          "best_bid": null,
+          "best_ask": 0.004,
+          "p": 0.0001403913171644795
         },
         {
           "label": "9°C",
           "lo": 9,
           "hi": 9,
-          "mid": 0.0055,
-          "best_bid": 0.001,
-          "best_ask": 0.012,
-          "p": 0.022346983383806605
+          "mid": 0.0025,
+          "best_bid": null,
+          "best_ask": 0.005,
+          "p": 0.009057335207740618
         },
         {
           "label": "10°C",
@@ -297,68 +182,183 @@
           "mid": 0.0025,
           "best_bid": 0.001,
           "best_ask": 0.004,
-          "p": 0.14321184204368193
+          "p": 0.09099525537097791
         },
         {
           "label": "11°C",
           "lo": 11,
           "hi": 11,
-          "mid": 0.047,
-          "best_bid": 0.034,
-          "best_ask": 0.06,
-          "p": 0.2566276404667145
+          "mid": 0.02,
+          "best_bid": 0.015,
+          "best_ask": 0.026,
+          "p": 0.2467582664911654
         },
         {
           "label": "12°C",
           "lo": 12,
           "hi": 12,
-          "mid": 0.63,
-          "best_bid": 0.63,
-          "best_ask": 0.64,
-          "p": 0.2754659008889525
+          "mid": 0.66,
+          "best_bid": 0.64,
+          "best_ask": 0.68,
+          "p": 0.36016711290587455
         },
         {
           "label": "13°C",
           "lo": 13,
           "hi": 13,
-          "mid": 0.32,
+          "mid": 0.325,
           "best_bid": 0.31,
-          "best_ask": 0.33,
-          "p": 0.22525917459910771
+          "best_ask": 0.34,
+          "p": 0.2378398242351904
         },
         {
           "label": "14°C",
           "lo": 14,
           "hi": 14,
-          "mid": 0.0095,
-          "best_bid": 0.005,
-          "best_ask": 0.014,
-          "p": 0.07115492342492864
+          "mid": 0.0065,
+          "best_bid": 0.004,
+          "best_ask": 0.009,
+          "p": 0.05139310705942645
         },
         {
           "label": "15°C or higher",
           "lo": 15,
           "hi": null,
-          "mid": 0.0025,
-          "best_bid": 0.001,
+          "mid": 0.002,
+          "best_bid": null,
           "best_ask": 0.004,
-          "p": 0.005102874751739202
+          "p": 0.003648463515456052
         }
       ]
     },
     {
-      "snapshot_at": "2026-12-21T20:35:22.898466Z",
+      "snapshot_at": "2026-12-22T05:47:44.395841Z",
+      "market": "london",
+      "market_name": "倫敦 LCY",
+      "target_date": "2026-12-24",
+      "tz": "Europe/London",
+      "unit": "C",
+      "bias": -0.6999999999999998,
+      "n_members": 82,
+      "mean": 13.456097560975609,
+      "p10": 12.61,
+      "p50": 13.6,
+      "p90": 14.2,
+      "buckets": [
+        {
+          "label": "7°C or below",
+          "lo": null,
+          "hi": 7,
+          "mid": 0.045,
+          "best_bid": null,
+          "best_ask": 0.08,
+          "p": 1.2196250784369784e-11
+        },
+        {
+          "label": "8°C",
+          "lo": 8,
+          "hi": 8,
+          "mid": 0.0255,
+          "best_bid": 0.002,
+          "best_ask": 0.049,
+          "p": 9.331104388420628e-08
+        },
+        {
+          "label": "9°C",
+          "lo": 9,
+          "hi": 9,
+          "mid": 0.04,
+          "best_bid": null,
+          "best_ask": 0.08,
+          "p": 5.290245654240584e-05
+        },
+        {
+          "label": "10°C",
+          "lo": 10,
+          "hi": 10,
+          "mid": 0.04,
+          "best_bid": null,
+          "best_ask": 0.08,
+          "p": 0.0028006584082311986
+        },
+        {
+          "label": "11°C",
+          "lo": 11,
+          "hi": 11,
+          "mid": 0.06,
+          "best_bid": null,
+          "best_ask": 0.16,
+          "p": 0.02521279291056792
+        },
+        {
+          "label": "12°C",
+          "lo": 12,
+          "hi": 12,
+          "mid": 0.145,
+          "best_bid": null,
+          "best_ask": 0.29,
+          "p": 0.11633182730831451
+        },
+        {
+          "label": "13°C",
+          "lo": 13,
+          "hi": 13,
+          "mid": 0.42,
+          "best_bid": 0.38,
+          "best_ask": 0.53,
+          "p": 0.3509909631995202
+        },
+        {
+          "label": "14°C",
+          "lo": 14,
+          "hi": 14,
+          "mid": 0.445,
+          "best_bid": 0.32,
+          "best_ask": 0.64,
+          "p": 0.387769622936127
+        },
+        {
+          "label": "15°C",
+          "lo": 15,
+          "hi": 15,
+          "mid": 0.275,
+          "best_bid": null,
+          "best_ask": 0.37,
+          "p": 0.10725182267189826
+        },
+        {
+          "label": "16°C",
+          "lo": 16,
+          "hi": 16,
+          "mid": 0.17,
+          "best_bid": null,
+          "best_ask": 0.33,
+          "p": 0.009161329752081586
+        },
+        {
+          "label": "17°C or higher",
+          "lo": 17,
+          "hi": null,
+          "mid": 0.04,
+          "best_bid": null,
+          "best_ask": 0.08,
+          "p": 0.0004279870334765883
+        }
+      ]
+    },
+    {
+      "snapshot_at": "2026-12-22T05:47:44.395841Z",
       "market": "hong-kong",
       "market_name": "香港 天文台",
       "target_date": "2026-12-22",
       "tz": "Asia/Hong_Kong",
       "unit": "C",
-      "bias": -0.7200000000000003,
+      "bias": -0.6599999999999998,
       "n_members": 82,
-      "mean": 20.01512195121951,
-      "p10": 19.13,
-      "p50": 20.119999999999997,
-      "p90": 20.82,
+      "mean": 19.833170731707316,
+      "p10": 19.17,
+      "p50": 19.86,
+      "p90": 20.46,
       "buckets": [
         {
           "label": "13°C or below",
@@ -367,7 +367,7 @@
           "mid": 0.0005,
           "best_bid": null,
           "best_ask": 0.001,
-          "p": 1.314634507272154e-06
+          "p": 6.722265021053539e-16
         },
         {
           "label": "14°C",
@@ -376,79 +376,79 @@
           "mid": 0.0005,
           "best_bid": null,
           "best_ask": 0.001,
-          "p": 0.00025493755554255147
+          "p": 5.444595248903803e-11
         },
         {
           "label": "15°C",
           "lo": 15,
           "hi": 15,
-          "mid": 0.0025,
+          "mid": 0.0005,
           "best_bid": null,
-          "best_ask": 0.005,
-          "p": 0.004129485778144176
+          "best_ask": 0.001,
+          "p": 3.200336777463591e-07
         },
         {
           "label": "16°C",
           "lo": 16,
           "hi": 16,
-          "mid": 0.005,
-          "best_bid": 0.001,
-          "best_ask": 0.009,
-          "p": 0.00913921002200578
+          "mid": 0.0005,
+          "best_bid": null,
+          "best_ask": 0.001,
+          "p": 0.0001645956440822419
         },
         {
           "label": "17°C",
           "lo": 17,
           "hi": 17,
-          "mid": 0.0255,
-          "best_bid": 0.021,
-          "best_ask": 0.03,
-          "p": 0.026210493333815033
+          "mid": 0.0005,
+          "best_bid": null,
+          "best_ask": 0.001,
+          "p": 0.010826766634441284
         },
         {
           "label": "18°C",
           "lo": 18,
           "hi": 18,
-          "mid": 0.245,
-          "best_bid": 0.23,
-          "best_ask": 0.26,
-          "p": 0.09327095753152494
+          "mid": 0.0005,
+          "best_bid": null,
+          "best_ask": 0.001,
+          "p": 0.13905198145764405
         },
         {
           "label": "19°C",
           "lo": 19,
           "hi": 19,
-          "mid": 0.57,
-          "best_bid": 0.55,
-          "best_ask": 0.59,
-          "p": 0.31362926037473954
+          "mid": 0.835,
+          "best_bid": 0.86,
+          "best_ask": 0.89,
+          "p": 0.43072182501919487
         },
         {
           "label": "20°C",
           "lo": 20,
           "hi": 20,
-          "mid": 0.135,
-          "best_bid": 0.12,
-          "best_ask": 0.15,
-          "p": 0.4093123956638028
+          "mid": 0.16,
+          "best_bid": 0.1,
+          "best_ask": 0.14,
+          "p": 0.34699432501834765
         },
         {
           "label": "21°C",
           "lo": 21,
           "hi": 21,
-          "mid": 0.018,
-          "best_bid": 0.012,
-          "best_ask": 0.024,
-          "p": 0.13551295227525506
+          "mid": 0.0035,
+          "best_bid": 0.002,
+          "best_ask": 0.006,
+          "p": 0.06934514310114509
         },
         {
           "label": "22°C",
           "lo": 22,
           "hi": 22,
-          "mid": 0.0025,
-          "best_bid": 0.001,
-          "best_ask": 0.004,
-          "p": 0.008469237740856828
+          "mid": 0.001,
+          "best_bid": null,
+          "best_ask": 0.002,
+          "p": 0.002877921775241676
         },
         {
           "label": "23°C or higher",
@@ -457,104 +457,104 @@
           "mid": 0.0005,
           "best_bid": null,
           "best_ask": 0.001,
-          "p": 6.975508980636891e-05
+          "p": 1.7121261778747077e-05
         }
       ]
     },
     {
-      "snapshot_at": "2026-12-21T20:35:22.898466Z",
+      "snapshot_at": "2026-12-22T05:47:44.395841Z",
       "market": "hong-kong",
       "market_name": "香港 天文台",
       "target_date": "2026-12-23",
       "tz": "Asia/Hong_Kong",
       "unit": "C",
-      "bias": -0.7200000000000003,
+      "bias": -0.6599999999999998,
       "n_members": 82,
-      "mean": 22.855365853658537,
-      "p10": 21.419999999999998,
-      "p50": 22.919999999999998,
-      "p90": 24.01,
+      "mean": 23.09780487804878,
+      "p10": 21.669999999999998,
+      "p50": 23.26,
+      "p90": 24.35,
       "buckets": [
         {
           "label": "16°C or below",
           "lo": null,
           "hi": 16,
-          "mid": 0.005,
+          "mid": 0.002,
           "best_bid": null,
-          "best_ask": 0.01,
-          "p": 3.5051364121483676e-09
+          "best_ask": 0.004,
+          "p": 3.577447762145655e-10
         },
         {
           "label": "17°C",
           "lo": 17,
           "hi": 17,
-          "mid": 0.006,
-          "best_bid": 0.002,
-          "best_ask": 0.01,
-          "p": 6.329030273976455e-06
+          "mid": 0.003,
+          "best_bid": 0.001,
+          "best_ask": 0.005,
+          "p": 1.1591369717570065e-06
         },
         {
           "label": "18°C",
           "lo": 18,
           "hi": 18,
-          "mid": 0.007,
-          "best_bid": 0.002,
-          "best_ask": 0.014,
-          "p": 0.0009402727201393616
+          "mid": 0.005,
+          "best_bid": 0.001,
+          "best_ask": 0.008,
+          "p": 0.0003024022559859253
         },
         {
           "label": "19°C",
           "lo": 19,
           "hi": 19,
-          "mid": 0.0085,
+          "mid": 0.0065,
           "best_bid": 0.003,
-          "best_ask": 0.015,
-          "p": 0.01551269259539906
+          "best_ask": 0.01,
+          "p": 0.008601687467951527
         },
         {
           "label": "20°C",
           "lo": 20,
           "hi": 20,
-          "mid": 0.0165,
-          "best_bid": 0.01,
-          "best_ask": 0.023,
-          "p": 0.06103636400449328
+          "mid": 0.0155,
+          "best_bid": 0.012,
+          "best_ask": 0.019,
+          "p": 0.04863779156174685
         },
         {
           "label": "21°C",
           "lo": 21,
           "hi": 21,
-          "mid": 0.115,
-          "best_bid": 0.1,
-          "best_ask": 0.13,
-          "p": 0.14594315865374563
+          "mid": 0.085,
+          "best_bid": 0.07,
+          "best_ask": 0.1,
+          "p": 0.12049218704656041
         },
         {
           "label": "22°C",
           "lo": 22,
           "hi": 22,
-          "mid": 0.39,
-          "best_bid": 0.38,
-          "best_ask": 0.4,
-          "p": 0.2883874794990403
+          "mid": 0.355,
+          "best_bid": 0.33,
+          "best_ask": 0.37,
+          "p": 0.250047588061441
         },
         {
           "label": "23°C",
           "lo": 23,
           "hi": 23,
-          "mid": 0.375,
-          "best_bid": 0.35,
-          "best_ask": 0.39,
-          "p": 0.32468844563072946
+          "mid": 0.445,
+          "best_bid": 0.42,
+          "best_ask": 0.46,
+          "p": 0.3415242051641938
         },
         {
           "label": "24°C",
           "lo": 24,
           "hi": 24,
-          "mid": 0.095,
-          "best_bid": 0.08,
+          "mid": 0.1,
+          "best_bid": 0.09,
           "best_ask": 0.11,
-          "p": 0.14211559654792863
+          "p": 0.19157732528148344
         },
         {
           "label": "25°C",
@@ -563,7 +563,7 @@
           "mid": 0.0095,
           "best_bid": 0.004,
           "best_ask": 0.015,
-          "p": 0.020711209325565676
+          "p": 0.03735133080942834
         },
         {
           "label": "26°C or higher",
@@ -572,43 +572,137 @@
           "mid": 0.0005,
           "best_bid": null,
           "best_ask": 0.001,
-          "p": 0.0006584484875482861
+          "p": 0.0014643228564919562
+        }
+      ]
+    },
+    {
+      "snapshot_at": "2026-12-22T05:47:44.395841Z",
+      "market": "hong-kong",
+      "market_name": "香港 天文台",
+      "target_date": "2026-12-24",
+      "tz": "Asia/Hong_Kong",
+      "unit": "C",
+      "bias": -0.6599999999999998,
+      "n_members": 82,
+      "mean": 23.07707317073171,
+      "p10": 22.06,
+      "p50": 22.96,
+      "p90": 24.14,
+      "buckets": [
+        {
+          "label": "18°C or below",
+          "lo": null,
+          "hi": 18,
+          "mid": 0.395,
+          "best_bid": null,
+          "best_ask": 0.71,
+          "p": 3.491966422022603e-05
+        },
+        {
+          "label": "19°C",
+          "lo": 19,
+          "hi": 19,
+          "mid": 0.33,
+          "best_bid": null,
+          "best_ask": 0.68,
+          "p": 0.0018510431868352174
+        },
+        {
+          "label": "20°C",
+          "lo": 20,
+          "hi": 20,
+          "mid": 0.34,
+          "best_bid": null,
+          "best_ask": 0.7,
+          "p": 0.020925458935643182
+        },
+        {
+          "label": "21°C",
+          "lo": 21,
+          "hi": 21,
+          "mid": 0.34,
+          "best_bid": null,
+          "best_ask": 0.7,
+          "p": 0.13314400227869924
+        },
+        {
+          "label": "22°C",
+          "lo": 22,
+          "hi": 22,
+          "mid": 0.34,
+          "best_bid": null,
+          "best_ask": 0.7,
+          "p": 0.3149659703255645
+        },
+        {
+          "label": "23°C",
+          "lo": 23,
+          "hi": 23,
+          "mid": 0.465,
+          "best_bid": 0.27,
+          "best_ask": 0.69,
+          "p": 0.33239357284093674
+        },
+        {
+          "label": "24°C",
+          "lo": 24,
+          "hi": 24,
+          "mid": 0.34,
+          "best_bid": null,
+          "best_ask": 0.7,
+          "p": 0.16654266203385407
+        },
+        {
+          "label": "25°C",
+          "lo": 25,
+          "hi": 25,
+          "mid": 0.34,
+          "best_bid": null,
+          "best_ask": 0.7,
+          "p": 0.02833698153992388
+        },
+        {
+          "label": "26°C",
+          "lo": 26,
+          "hi": 26,
+          "mid": 0.34,
+          "best_bid": null,
+          "best_ask": 0.7,
+          "p": 0.0017814684255955332
+        },
+        {
+          "label": "27°C",
+          "lo": 27,
+          "hi": 27,
+          "mid": 0.34,
+          "best_bid": null,
+          "best_ask": 0.7,
+          "p": 2.389031281638457e-05
+        },
+        {
+          "label": "28°C or higher",
+          "lo": 28,
+          "hi": null,
+          "mid": 0.425,
+          "best_bid": null,
+          "best_ask": 0.78,
+          "p": 3.045591075269653e-08
         }
       ]
     }
   ],
-  "pending": [
-    {
-      "market": "nyc",
-      "target_date": "2026-12-20",
-      "reason": "實測資料抓取失敗"
-    },
-    {
-      "market": "london",
-      "target_date": "2026-12-20",
-      "reason": "實測資料抓取失敗"
-    },
-    {
-      "market": "hong-kong",
-      "target_date": "2026-12-21",
-      "reason": "天文台未發佈"
-    }
-  ],
+  "pending": [],
   "errors": [
     {
       "market": "nyc",
-      "stage": "settlement actuals",
-      "error": "ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=LGA&data=tmpf&year1=2026&month1=12&day1=14&year2=2026&month2=12&day2=21&tz=America%2FNew_York&format=onlycomma&latlon=no&missing=M&trace=T&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    {
-      "market": "london",
-      "stage": "settlement actuals",
-      "error": "ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=EGLC&data=tmpc&year1=2026&month1=12&day1=14&year2=2026&month2=12&day2=21&tz=Europe%2FLondon&format=onlycomma&latlon=no&missing=M&trace=T&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "stage": "settlement market 2026-12-20",
+      "error": "ValueError: unrecognized bucket label: 36°F to 37°F"
     },
     {
       "market": "nyc",
-      "stage": "snapshot 2026-12-21",
-      "error": "ValueError: unrecognized bucket label: 38°F to 39°F"
+      "stage": "settlement market 2026-12-19",
+      "error": "ValueError: unrecognized bucket label: 34°F to 35°F"
     },
     {
       "market": "nyc",
