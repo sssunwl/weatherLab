@@ -3089,5 +3089,18 @@
     "placed_at": "2026-12-22T05:47:44.395841Z",
     "status": "open",
     "pnl": null
+  },
+  {
+    "id": "f44df158a675b611",
+    "market": "hong-kong",
+    "target_date": "2026-12-24",
+    "bucket": "22°C",
+    "p": 0.2625159813368875,
+    "best_ask": 0.13,
+    "edge": 0.13251598133688752,
+    "shares": 76.92307692307692,
+    "placed_at": "2026-12-22T18:30:08.313865Z",
+    "status": "open",
+    "pnl": null
   }
 ]
