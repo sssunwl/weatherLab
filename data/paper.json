@@ -3117,5 +3117,18 @@
     "placed_at": "2026-12-23T05:00:25.875710Z",
     "status": "open",
     "pnl": null
+  },
+  {
+    "id": "cb72ec1810ae1f88",
+    "market": "london",
+    "target_date": "2026-12-25",
+    "bucket": "13°C",
+    "p": 0.20059483742147005,
+    "best_ask": 0.11,
+    "edge": 0.09059483742147005,
+    "shares": 90.9090909090909,
+    "placed_at": "2026-12-23T18:25:09.642215Z",
+    "status": "open",
+    "pnl": null
   }
 ]
