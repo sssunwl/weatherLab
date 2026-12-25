@@ -3132,5 +3132,31 @@
     "placed_at": "2026-12-23T18:25:09.642215Z",
     "status": "open",
     "pnl": null
+  },
+  {
+    "id": "9c2f1aafe6d60c42",
+    "market": "london",
+    "target_date": "2026-12-26",
+    "bucket": "14°C",
+    "p": 0.28033242383805457,
+    "best_ask": 0.11,
+    "edge": 0.17033242383805458,
+    "shares": 90.9090909090909,
+    "placed_at": "2026-12-25T18:04:36.247820Z",
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": "d12753be48564848",
+    "market": "hong-kong",
+    "target_date": "2026-12-27",
+    "bucket": "14°C",
+    "p": 0.19546658054384,
+    "best_ask": 0.11,
+    "edge": 0.08546658054384,
+    "shares": 90.9090909090909,
+    "placed_at": "2026-12-25T18:04:36.247820Z",
+    "status": "open",
+    "pnl": null
   }
 ]
