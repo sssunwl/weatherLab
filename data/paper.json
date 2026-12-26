@@ -3130,8 +3130,9 @@
     "edge": 0.09059483742147005,
     "shares": 90.9090909090909,
     "placed_at": "2026-12-23T18:25:09.642215Z",
-    "status": "open",
-    "pnl": null
+    "status": "lost",
+    "pnl": -10.0,
+    "settled_at": "2026-12-26T04:52:09.024386Z"
   },
   {
     "id": "9c2f1aafe6d60c42",
@@ -3156,6 +3157,32 @@
     "edge": 0.08546658054384,
     "shares": 90.9090909090909,
     "placed_at": "2026-12-25T18:04:36.247820Z",
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": "56b59725b3ca16fd",
+    "market": "london",
+    "target_date": "2026-12-27",
+    "bucket": "11°C",
+    "p": 0.43762997707502443,
+    "best_ask": 0.32,
+    "edge": 0.11762997707502443,
+    "shares": 31.25,
+    "placed_at": "2026-12-26T04:52:09.024386Z",
+    "status": "open",
+    "pnl": null
+  },
+  {
+    "id": "577a1ef880795fc9",
+    "market": "hong-kong",
+    "target_date": "2026-12-27",
+    "bucket": "16°C",
+    "p": 0.2886001839643328,
+    "best_ask": 0.19,
+    "edge": 0.09860018396433279,
+    "shares": 52.63157894736842,
+    "placed_at": "2026-12-26T04:52:09.024386Z",
     "status": "open",
     "pnl": null
   }
