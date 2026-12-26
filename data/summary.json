@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:52:09.024386Z",
+  "generated_at": "2026-12-26T17:07:33.146433Z",
   "markets": {
     "nyc": {
       "hits": 2,
@@ -27,7 +27,7 @@
     "market_brier": 0.48908293735576686
   },
   "paper": {
-    "trades": 228,
+    "trades": 230,
     "resolved": 223,
     "wins": 26,
     "win_rate": 0.11659192825112108,
